@@ -43,5 +43,6 @@ int maxProfit(int n, int** edges, int edgesSize,
     long long ans = dp[total - 1];
     free(indegree);
     free(prereq);
+    free(dp);
     return (int)ans;
 }
